@@ -1,0 +1,10 @@
+{
+  "direction": "R03",
+  "date": "2026-12-23",
+  "status": "第二轮计划已归档",
+  "question": "首轮背离信号的改善能否在未抽日期复现？",
+  "result": "锁定原参数，计划复验 2026 年 1 至 11 月新增 286 天，并分析环境差异。",
+  "conclusion": "尚未读取新增日包。",
+  "next": "核对原参数与日期，执行复验。",
+  "evidence": "experiments/R03/run02/plan.md"
+}
