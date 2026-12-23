@@ -22,3 +22,7 @@
 ## 从聚合成交提取特征
 
 PowerShell 下运行 Get-Content data/trades.csv | python features.py 可生成 R01、R03 所需的秒级基础特征。CSV 表头为 ts_ms,qty,buyer_maker，按 UTC 毫秒排序，数量使用基础币，买方为挂单方填 true（主动卖出），否则填 false。先统一时间单位并去重。输出量差、笔数差和最大成交占比。每秒结束后才可使用该秒特征，实际接收延迟另计。无成交记录的秒不输出，须先区分断流与真实无成交。特征需经实验规则转为信号，再交给 study.py。
+
+## R03 研究交接
+
+[第二轮报告](experiments/R03/run02/report.md) 已归档为 [000009](archives/000009.json)。下一次独立复核可直接将 [Dot 复验任务单](docs/Dot-R03独立复验.md) 全文交给 Dot。任务单涵盖原始数据准备、两轮复现、独立检查和私有分支交付。
