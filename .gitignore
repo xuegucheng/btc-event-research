@@ -1,0 +1,7 @@
+data/
+.env*
+draft.json
+__pycache__/
+*.parquet
+*.sqlite*
+.venv/

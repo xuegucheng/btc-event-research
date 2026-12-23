@@ -1,0 +1,10 @@
+{
+  "direction":"R01",
+  "date":"YYYY-MM-DD",
+  "status":"待复验",
+  "question":"做了什么，为什么",
+  "result":"样本期、独立窗口数、对照和样本外结果",
+  "conclusion":"结果对判断意味着什么",
+  "next":"下一步",
+  "evidence":"experiments/R01/run01/report.md"
+}
