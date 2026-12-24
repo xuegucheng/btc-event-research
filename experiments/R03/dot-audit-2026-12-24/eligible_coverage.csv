@@ -1,0 +1,5 @@
+period,size,sum
+holdout,51336,51336
+new,407832,407832
+train,17112,17112
+validation,17112,17112

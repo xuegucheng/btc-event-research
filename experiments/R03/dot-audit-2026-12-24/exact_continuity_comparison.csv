@@ -1,0 +1,9 @@
+period,reference,n,changed_continuity,changed_high_flag,changed_main_event_keys
+holdout,original,3650,20,1,0
+holdout,independent_float,3650,18,2,0
+new,original,28710,113,6,0
+new,independent_float,28710,106,3,0
+train,original,1214,13,1,0
+train,independent_float,1214,10,0,0
+validation,original,1197,5,0,0
+validation,independent_float,1197,3,0,0

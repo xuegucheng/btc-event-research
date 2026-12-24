@@ -1,0 +1,320 @@
+[
+  {
+    "path": "adjacent_day_ids.csv",
+    "bytes": 16695,
+    "sha256": "257e453604e33c49aa2f0e9e7c9d13c815c8ca892bfab7bbbe41cb940997fbc4",
+    "committed": true
+  },
+  {
+    "path": "available_days.py",
+    "bytes": 883,
+    "sha256": "850734c1e1e9c809362fc44e5dcb5010d5a78a533d79d10b76aa57eb4851aa79",
+    "committed": true
+  },
+  {
+    "path": "block_robustness.csv",
+    "bytes": 1573,
+    "sha256": "25827eff6e4612df0f66d4bcfd169f39b110899dce673020819444314be66fa5",
+    "committed": true
+  },
+  {
+    "path": "causal_key_comparison.json",
+    "bytes": 95,
+    "sha256": "804b08d48983bc0e82e8bfeb5619c1e31e56295ef5fd8cfe09ff1b6811dbff20",
+    "committed": true
+  },
+  {
+    "path": "closed_day_events.csv",
+    "bytes": 334,
+    "sha256": "81378c74eec338a033841449cdf3df88efeeb342b1946fe0b3c33cf1ab85655d",
+    "committed": true
+  },
+  {
+    "path": "compare.py",
+    "bytes": 6276,
+    "sha256": "fdd2222b988b796f6973e174601b7e5a12560110e09905dd5eeefac9392b4cab",
+    "committed": true
+  },
+  {
+    "path": "comparison_run.log",
+    "bytes": 3020,
+    "sha256": "bf96a943be38596b242cc8fb6b7dc369c281c28cc8a5ae4dd5d4cc9221d55f02",
+    "committed": true
+  },
+  {
+    "path": "comparisons.csv",
+    "bytes": 1193,
+    "sha256": "c32a14a99f274f526cc295e126e3d1e4468cf99ca3ebfaeb58f04481add275c8",
+    "committed": true
+  },
+  {
+    "path": "daily_comparison.csv",
+    "bytes": 23577,
+    "sha256": "8fe3a88b03511427bb34e5dd80a7219316a39b841fa6814a378de21bbdc6e48e",
+    "committed": true
+  },
+  {
+    "path": "differences.csv",
+    "bytes": 13563,
+    "sha256": "552fe06f11e8b3a255bad3987fda407973c350ad3ecc28b218dcd9006c6c4101",
+    "committed": true
+  },
+  {
+    "path": "download_checks.csv",
+    "bytes": 109315,
+    "sha256": "5055608e3957726525a11a77a5eac7f6823301f2f445e3fdbd7c3ade41cb60a6",
+    "committed": true
+  },
+  {
+    "path": "download_execution.log",
+    "bytes": 1132,
+    "sha256": "aacb35fcf0f193d23e3ce9eda5316135acab6289b60c99bfcf62a37ee569f970",
+    "committed": true
+  },
+  {
+    "path": "eligible_coverage.csv",
+    "bytes": 95,
+    "sha256": "ac06a5003725b8fd3c00bbf1910db5446eb637cd7cbaecab7ab2c0f4ec08025a",
+    "committed": true
+  },
+  {
+    "path": "exact_continuity.py",
+    "bytes": 3485,
+    "sha256": "7b343d07e9e6fe6649c6ebe1ef39e145ce079536b42bcad1b0f98c030beccb10",
+    "committed": true
+  },
+  {
+    "path": "exact_continuity_comparison.csv",
+    "bytes": 344,
+    "sha256": "3cb62d329ff250b9a4e8e398f7628166280b227d93b99551095a4654bae2feae",
+    "committed": true
+  },
+  {
+    "path": "exact_continuity_quality.csv",
+    "bytes": 13618,
+    "sha256": "cb5b9356072f5820de97421d0bce9105527c2fcae1335ce8130f73fcfd40056c",
+    "committed": true
+  },
+  {
+    "path": "exact_execution.log",
+    "bytes": 1259,
+    "sha256": "4bbc14123faab12726696d351f857ee0b358a6830355af73ebf38470b92b27af",
+    "committed": true
+  },
+  {
+    "path": "exact_thresholds.json",
+    "bytes": 314,
+    "sha256": "a62e060c5bd307cb1c13dc41543b6de5ac8c665613aa408c7beed8514055046d",
+    "committed": true
+  },
+  {
+    "path": "fetch_frozen.py",
+    "bytes": 3149,
+    "sha256": "fd50cc414a36437be196f9267de9e3874925348b6acd4fe09191138b37fe0371",
+    "committed": true
+  },
+  {
+    "path": "independent.py",
+    "bytes": 14327,
+    "sha256": "7b03ecb200f2abfa0b99bfa7fb8f989bd2b34232c8a1fb0e789b02f4fb00070c",
+    "committed": true
+  },
+  {
+    "path": "independent_diagnostics.csv",
+    "bytes": 3234,
+    "sha256": "ba5dbf851feb518e0f5ca29350720a1e0e7c98968daaaac4dd1013c69c9ac937",
+    "committed": true
+  },
+  {
+    "path": "independent_diagnostics_causal.csv",
+    "bytes": 3234,
+    "sha256": "ba5dbf851feb518e0f5ca29350720a1e0e7c98968daaaac4dd1013c69c9ac937",
+    "committed": true
+  },
+  {
+    "path": "independent_diagnostics_exact.csv",
+    "bytes": 3234,
+    "sha256": "ba5dbf851feb518e0f5ca29350720a1e0e7c98968daaaac4dd1013c69c9ac937",
+    "committed": true
+  },
+  {
+    "path": "independent_events.csv.gz",
+    "bytes": 2689789,
+    "sha256": "811c077c88e73fc7d41481b9f3de11c038b4de9d0b896d8ef6e4f363f3b7ba8c",
+    "committed": false
+  },
+  {
+    "path": "independent_events_causal.csv.gz",
+    "bytes": 2689796,
+    "sha256": "f6ffd5ebd1f0b89cfe1ff6f8dad6538d669b0451af8771b4275582b2410a8017",
+    "committed": false
+  },
+  {
+    "path": "independent_events_exact.csv.gz",
+    "bytes": 2689781,
+    "sha256": "7ec05a6bdffa211d04f7ce292bfd8ba1b1a0346c1093ca1f2f1be41efaf7c576",
+    "committed": false
+  },
+  {
+    "path": "independent_execution.log",
+    "bytes": 1273,
+    "sha256": "d186350252ec3e3d602b02434cdfe63b2574a21666feed9422e5f1a390754881",
+    "committed": true
+  },
+  {
+    "path": "independent_explore.csv",
+    "bytes": 2532,
+    "sha256": "e3f159ade40daf437db35becea29e61cdc8bb1c82e840c73da785c6eb389ba65",
+    "committed": true
+  },
+  {
+    "path": "independent_explore_causal.csv",
+    "bytes": 2532,
+    "sha256": "e3f159ade40daf437db35becea29e61cdc8bb1c82e840c73da785c6eb389ba65",
+    "committed": true
+  },
+  {
+    "path": "independent_explore_exact.csv",
+    "bytes": 2531,
+    "sha256": "ed4c3e8a3e6d3e98b879c18240a1f35f495794a77df7bdefe8c84dc01b0886aa",
+    "committed": true
+  },
+  {
+    "path": "independent_monthly.csv",
+    "bytes": 1824,
+    "sha256": "89fd27f890d24efd156fcc09191991bedbd035b04d4c2c031ee13a825cd39bdf",
+    "committed": true
+  },
+  {
+    "path": "independent_monthly_causal.csv",
+    "bytes": 1824,
+    "sha256": "89fd27f890d24efd156fcc09191991bedbd035b04d4c2c031ee13a825cd39bdf",
+    "committed": true
+  },
+  {
+    "path": "independent_monthly_exact.csv",
+    "bytes": 1824,
+    "sha256": "89fd27f890d24efd156fcc09191991bedbd035b04d4c2c031ee13a825cd39bdf",
+    "committed": true
+  },
+  {
+    "path": "independent_periods.csv",
+    "bytes": 1181,
+    "sha256": "9f2036ed5e28ee1742b8d5c0f3228c1ba052a66e5c94b6dd0169caba66839142",
+    "committed": true
+  },
+  {
+    "path": "independent_periods_causal.csv",
+    "bytes": 1181,
+    "sha256": "9f2036ed5e28ee1742b8d5c0f3228c1ba052a66e5c94b6dd0169caba66839142",
+    "committed": true
+  },
+  {
+    "path": "independent_periods_exact.csv",
+    "bytes": 1181,
+    "sha256": "9f2036ed5e28ee1742b8d5c0f3228c1ba052a66e5c94b6dd0169caba66839142",
+    "committed": true
+  },
+  {
+    "path": "independent_summary.csv",
+    "bytes": 2200,
+    "sha256": "0ffbbd195074b69aab7e9e2b972068c71868839605a3e90be70d2b82b7d5fd0f",
+    "committed": true
+  },
+  {
+    "path": "independent_summary_causal.csv",
+    "bytes": 2200,
+    "sha256": "0ffbbd195074b69aab7e9e2b972068c71868839605a3e90be70d2b82b7d5fd0f",
+    "committed": true
+  },
+  {
+    "path": "independent_summary_exact.csv",
+    "bytes": 2200,
+    "sha256": "0ffbbd195074b69aab7e9e2b972068c71868839605a3e90be70d2b82b7d5fd0f",
+    "committed": true
+  },
+  {
+    "path": "independent_thresholds.json",
+    "bytes": 314,
+    "sha256": "a62e060c5bd307cb1c13dc41543b6de5ac8c665613aa408c7beed8514055046d",
+    "committed": true
+  },
+  {
+    "path": "index_quality.csv",
+    "bytes": 1233,
+    "sha256": "39aed277a67a013558c466edf47db1350707bea2a4dd408213922dbfcdf66689",
+    "committed": true
+  },
+  {
+    "path": "known_closures.csv",
+    "bytes": 1301,
+    "sha256": "fb72cff8ba7c24187f55fd14c9883c754de432aafb1924196b0859cc8808bee6",
+    "committed": true
+  },
+  {
+    "path": "plan.md",
+    "bytes": 4678,
+    "sha256": "07b2656131e646922c9ff6af0f3bcec545f443b4c20e6da04f216c3b140b47af",
+    "committed": true
+  },
+  {
+    "path": "product_semantics.md",
+    "bytes": 2376,
+    "sha256": "19dcf3a1c6e06393ce1c236ac774695f02c2af9e35168b965991cf44af9c8438",
+    "committed": true
+  },
+  {
+    "path": "raw_quality.csv",
+    "bytes": 38058,
+    "sha256": "89e99165c5d2f1dd856d12100176e59a53b6677620bc14f17ff352ca315ab1ce",
+    "committed": true
+  },
+  {
+    "path": "replay_execution.log",
+    "bytes": 10539,
+    "sha256": "c11f0e9cc580f14b5efe29b6544e329cb8d9a02bf00fbdad2dcdbdb039b1e1aa",
+    "committed": true
+  },
+  {
+    "path": "replay_hashes.csv",
+    "bytes": 1744,
+    "sha256": "fc207df6d9abb9c853b31cd37f7e42d3e2d5a27c2e37c0d42b44288128e7258d",
+    "committed": true
+  },
+  {
+    "path": "report.md",
+    "bytes": 13747,
+    "sha256": "b3dd697096295f8bfd05acd88d606af9bb7178ca13da25690f09dc98727be036",
+    "committed": true
+  },
+  {
+    "path": "reproduce.md",
+    "bytes": 3277,
+    "sha256": "77366a89ca72c1d7b2713eae2159d55eebb5f387bd8ba45cb276e97ad132b76f",
+    "committed": true
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 60,
+    "sha256": "8f7fe87cd4d3900722f22d6867056709a4e0a823dbeb248a2c67b667d06f0fe3",
+    "committed": true
+  },
+  {
+    "path": "robustness.py",
+    "bytes": 2424,
+    "sha256": "075308791224b2dcda1bc204c55680b77ca9af086db96f7914c92698c17ef18b",
+    "committed": true
+  },
+  {
+    "path": "test_independent.py",
+    "bytes": 3924,
+    "sha256": "22c8af7e0ad88ba653a430e72f41806ba60f22b9a70f4036206c555873e96fb6",
+    "committed": true
+  },
+  {
+    "path": "tests_execution.log",
+    "bytes": 828,
+    "sha256": "8da05c83cbc8f01f92b45a8939d742d8ee69b3e27611219aecb2b4a60cbe1c6b",
+    "committed": true
+  }
+]
