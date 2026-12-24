@@ -1,0 +1,13 @@
+test_calendar (test_independent.AuditTests.test_calendar) ... ok
+test_entry_exit (test_independent.AuditTests.test_entry_exit) ... ok
+test_exact_balance_is_not_directional (test_independent.AuditTests.test_exact_balance_is_not_directional) ... ok
+test_exact_duplicate (test_independent.AuditTests.test_exact_duplicate) ... ok
+test_matching_and_tie (test_independent.AuditTests.test_matching_and_tie) ... ok
+test_missing_endpoint_changes_retrospective_selection (test_independent.AuditTests.test_missing_endpoint_changes_retrospective_selection) ... ok
+test_units_and_boundaries (test_independent.AuditTests.test_units_and_boundaries) ... ok
+test_volume_sign_features (test_independent.AuditTests.test_volume_sign_features) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.044s
+
+OK

@@ -1,0 +1,32 @@
+exact continuity days 20
+exact continuity days 40
+Traceback (most recent call last):
+  File "<workspace>/r03-delivery/experiments/R03/dot-audit-2026-12-24/exact_continuity.py", line 63, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "<workspace>/r03-delivery/experiments/R03/dot-audit-2026-12-24/exact_continuity.py", line 40, in main
+    cont,n,residual=exact_minute_continuity(path,d)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>/r03-delivery/experiments/R03/dot-audit-2026-12-24/exact_continuity.py", line 11, in exact_minute_continuity
+    assert (np.diff(ts)>=0).all()
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+RESTART 2026-12-24T13:59:33+08:00: move monotonic timestamp assertion after exact-byte duplicate removal; no economics changed.
+exact continuity days 20
+exact continuity days 40
+exact continuity days 60
+exact continuity days 80
+exact continuity days 100
+exact continuity days 120
+exact continuity days 140
+exact continuity days 160
+exact continuity days 180
+exact continuity days 200
+exact continuity days 220
+exact continuity days 240
+exact continuity days 260
+exact continuity days 280
+exact continuity days 300
+exact continuity days 320
+exact continuity days 340

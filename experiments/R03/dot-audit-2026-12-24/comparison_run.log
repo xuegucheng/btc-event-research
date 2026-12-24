@@ -1,0 +1,20 @@
+                   comparison  original_rows  observed_rows  common_rows  missing_keys  extra_keys  fields_checked  mismatched_fields  max_abs_numeric
+      run01 replay events.csv           6061           6061         6061             0           0          121220                  0     0.000000e+00
+     run01 replay summary.csv              9              9            9             0           0             153                  0     0.000000e+00
+    run01 replay manifest.csv             60             60           60             0           0             180                  0     0.000000e+00
+     run01 replay monthly.csv             23             23           23             0           0             138                  0     0.000000e+00
+     run01 replay explore.csv             30             30           30             0           0             180                  0     0.000000e+00
+   run02 replay events.csv.gz          28710          28710        28710             0           0          631620                  0     1.001803e-16
+     run02 replay summary.csv              3              3            3             0           0              51                  0     0.000000e+00
+    run02 replay manifest.csv            286            286          286             0           0             858                  0     0.000000e+00
+     run02 replay periods.csv             13             13           13             0           0             117                  0     0.000000e+00
+ run02 replay diagnostics.csv             51             51           51             0           0             306                  0     0.000000e+00
+     run02 replay repairs.csv              1              1            1             0           0               4                  0     0.000000e+00
+     run01 independent events           6061           6061         6061             0           0          121220                 25     1.000000e+00
+    run01 independent summary              9              9            9             0           0             153                  0     4.933530e-08
+    run01 independent monthly             23             23           23             0           0             138                  0     4.545500e-08
+    run01 independent explore             30             30           30             0           0             180                  8     1.000000e+00
+     run02 independent events          28710          28710        28710             0           0          631620                103     1.000000e+00
+    run02 independent summary              3              3            3             0           0              51                  0     4.311000e-09
+    run02 independent periods             13             13           13             0           0             117                  0     4.864000e-09
+run02 independent diagnostics             51             51           51             0           0             306                  0     4.964000e-09
