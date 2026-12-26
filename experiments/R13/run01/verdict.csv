@@ -1,0 +1,9 @@
+rule,enough,stable,better
+A,True,False,False
+absolute,True,False,False
+B,True,False,False
+C,True,False,False
+two,True,False,False
+both,True,False,False
+DA,True,False,False
+DC,True,False,False
