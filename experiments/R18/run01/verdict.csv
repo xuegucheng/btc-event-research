@@ -1,0 +1,16 @@
+parent,rule,pass3_0,pass3_2,pass4_0,pass4_2,pass5_0,pass5_2,better,beats_random,robust
+F,average,False,False,False,False,False,False,False,False,False
+F,high,False,False,False,False,False,False,False,,False
+F,late,False,False,False,False,False,False,False,False,False
+F,multi,False,False,False,False,False,False,False,False,False
+F,strict,False,False,False,False,False,False,False,False,False
+U,average,False,False,False,False,False,False,False,False,False
+U,high,False,False,False,False,False,False,False,,False
+U,late,False,False,False,False,False,False,False,False,False
+U,multi,False,False,False,False,False,False,False,False,False
+U,strict,False,False,False,False,False,False,False,False,False
+Y,average,False,False,False,False,False,False,False,False,False
+Y,high,False,False,False,False,False,False,False,,False
+Y,late,False,False,False,False,False,False,False,False,False
+Y,multi,False,False,False,False,False,False,False,False,False
+Y,strict,False,False,False,False,False,False,False,False,False
