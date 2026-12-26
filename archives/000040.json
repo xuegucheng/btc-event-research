@@ -1,0 +1,10 @@
+{
+  "direction": "R18",
+  "date": "2026-12-27",
+  "question": "联合预测能否在多种执行条件下稳定保本？",
+  "status": "首轮计划已归档",
+  "result": "登记四种模型、单独波动筛选和六个主执行场景。",
+  "conclusion": "尚未查看新结果。",
+  "next": "逐月训练并重放同月同波动随机对照。",
+  "evidence": "experiments/R18/run01/plan.md"
+}
