@@ -1,0 +1,10 @@
+{
+  "direction": "R08",
+  "date": "2026-12-26",
+  "question": "C1 改变偏离、周期、方向和连续性后能否稳定保本？",
+  "status": "C1 计划已归档",
+  "result": "预登记 270 个组合和跨年、逐月及多重比较标准。",
+  "conclusion": "未计算组合表现。",
+  "next": "先用 2024 和 2025 锁定复核版本，再评价测试段。",
+  "evidence": "experiments/R08/run03/plan.md"
+}
