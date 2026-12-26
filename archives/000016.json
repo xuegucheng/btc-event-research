@@ -1,0 +1,10 @@
+{
+  "direction": "R08",
+  "date": "2026-12-26",
+  "question": "恐慌反转、趋势回调、震荡回归三套完整规则能否在固定支付下盈利？",
+  "status": "首轮计划已归档",
+  "result": "固定三套规则、10 分钟结算和独立账户风控。",
+  "conclusion": "尚未计算组合表现。",
+  "next": "在相同历史区间执行并核对。",
+  "evidence": "experiments/R08/run01/plan.md"
+}
