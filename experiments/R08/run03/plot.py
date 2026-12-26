@@ -12,7 +12,7 @@ plt.rcParams.update({"font.family":"Microsoft YaHei","axes.unicode_minus":False,
 a = pd.read_csv(HERE/"review.csv")
 g = a[(a.direction=="up")&(a.kind=="repeat")]
 fig,axes = plt.subplots(3,1,figsize=(10,9))
-fig.subplots_adjust(top=.87,bottom=.09,left=.15,right=.97,hspace=.55)
+fig.subplots_adjust(top=.84,bottom=.09,left=.15,right=.97,hspace=.55)
 fig.text(.05,.947,"连续向下偏离后买涨，优势能否跨年延续？",fontsize=18,weight="bold")
 fig.text(.05,.90,"格内为模拟胜率（%）   /   绿色高于保本线 55.56%，橙色低于保本线   /   黑框为预选版本",color="#50637a")
 cmap=LinearSegmentedColormap.from_list("gain",["#efaf89","#f6f6f2","#66c6b7"])
