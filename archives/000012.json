@@ -1,0 +1,10 @@
+{
+  "direction": "R06",
+  "date": "2026-12-26",
+  "question": "急跌前一小时上涨，能否提高随后十分钟的反弹率？",
+  "status": "首轮计划已归档",
+  "result": "冻结 R05 急跌门槛及一小时趋势条件，另留 12 月新增样本。",
+  "conclusion": "尚未计算趋势分组。",
+  "next": "核对 R05 事件并比较过滤前后反弹率。",
+  "evidence": "experiments/R06/run01/plan.md"
+}
