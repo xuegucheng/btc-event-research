@@ -1,0 +1,10 @@
+{
+  "direction": "R08",
+  "date": "2026-12-26",
+  "question": "A 和 C 各项条件能否稳定提高胜率？",
+  "status": "拆解计划已归档",
+  "result": "锁定 17 个版本与 14 组对比，统一入场和结算时间。",
+  "conclusion": "区分信号本身和风控后的实际模拟。",
+  "next": "重放账户并核对原版。",
+  "evidence": "experiments/R08/run02/plan.md"
+}
