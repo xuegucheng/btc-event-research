@@ -1,0 +1,9 @@
+parent,gate,enough,stable,better
+A,bias,True,False,False
+A,dual,True,False,False
+A,rebound,True,False,False
+A,recent,True,False,False
+C,bias,True,False,False
+C,dual,True,False,False
+C,rebound,True,False,False
+C,recent,False,False,False
