@@ -1,0 +1,10 @@
+{
+  "direction": "R12",
+  "date": "2026-12-26",
+  "question": "R10-D 加 B 在 2024 失效的原因和工作日稳定环境是什么？",
+  "status": "首轮计划已归档",
+  "result": "锁定提前反弹、双强度、五种环境及延迟入场共 19 个版本。",
+  "conclusion": "尚未读取新增分组结果。",
+  "next": "核对 R11 账户并拆解压力是否停止和随后涨跌。",
+  "evidence": "experiments/R12/run01/plan.md"
+}
