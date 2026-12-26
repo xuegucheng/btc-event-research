@@ -1,0 +1,10 @@
+{
+  "direction": "R09",
+  "date": "2026-12-26",
+  "question": "周末的行情特征能否让工作日 C1 稳定保本？",
+  "status": "首轮计划已归档",
+  "result": "锁定按小时匹配和九个工作日筛选版本。",
+  "conclusion": "已知周末总表现，尚未拟合相似度。",
+  "next": "重放工作日账户并检查稳定性。",
+  "evidence": "experiments/R09/run01/plan.md"
+}
