@@ -1,0 +1,10 @@
+{
+  "direction": "R07",
+  "date": "2026-12-26",
+  "question": "永续急跌后买盘深度恢复，随后十分钟更容易反弹吗？",
+  "status": "首轮计划已归档",
+  "result": "锁定永续 −0.2% 深度恢复和分组对照。",
+  "conclusion": "历史汇总数据只能检验深度变化。",
+  "next": "核对历史数据及实时序号，执行代理检验。",
+  "evidence": "experiments/R07/run01/plan.md"
+}
