@@ -1,0 +1,10 @@
+{
+  "direction": "R16",
+  "date": "2026-12-26",
+  "question": "合并信号、延迟和价格变化后工作日买涨能否稳定保本？",
+  "status": "首轮计划已归档",
+  "result": "锁定交并集、分层随机、九格窗口及延迟与价格检验。",
+  "conclusion": "尚未读取新结果。",
+  "next": "复核原交易并回放 48 个主账户。",
+  "evidence": "experiments/R16/run01/plan.md"
+}
