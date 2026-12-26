@@ -1,0 +1,10 @@
+{
+  "direction": "R04",
+  "date": "2026-12-26",
+  "status": "首轮计划已归档",
+  "question": "永续急涨时现货净买量不为正，是否更容易回落？",
+  "result": "锁定五分钟冲击、匹配规则与十分钟看跌检验。",
+  "conclusion": "尚未计算结果。",
+  "next": "核对三路行情，执行预登记检验。",
+  "evidence": "experiments/R04/run01/plan.md"
+}
