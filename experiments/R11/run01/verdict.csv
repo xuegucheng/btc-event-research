@@ -1,0 +1,15 @@
+rule,delay,enough,stable,better
+A,3,True,False,False
+B,3,True,False,False
+C,3,False,False,False
+D,3,False,False,False
+DA,3,False,False,False
+DB,3,False,False,False
+DC,3,False,False,False
+A,5,True,False,False
+B,5,True,False,False
+C,5,False,False,False
+D,5,False,False,False
+DA,5,False,False,False
+DB,5,False,False,False
+DC,5,False,False,False
