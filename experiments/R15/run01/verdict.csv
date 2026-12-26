@@ -1,0 +1,9 @@
+parent,rule,enough,stable,better,beats_random
+A,A,True,False,False,False
+A,B,True,False,False,False
+A,C,True,False,False,False
+A,D,False,False,False,False
+C,A,True,False,False,False
+C,B,True,False,False,False
+C,C,True,False,False,False
+C,D,False,False,False,False
