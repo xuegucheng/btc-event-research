@@ -1,0 +1,10 @@
+{
+  "direction": "R15",
+  "date": "2026-12-26",
+  "question": "固定窗口反弹状态与双模型能否稳定保本并优于随机等量减单？",
+  "status": "首轮计划已归档",
+  "result": "锁定八项检验、等成交和等候选两组随机对照。",
+  "conclusion": "尚未计算新规则结果。",
+  "next": "重放四种状态和随机减单账户。",
+  "evidence": "experiments/R15/run01/plan.md"
+}
