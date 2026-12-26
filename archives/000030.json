@@ -1,0 +1,10 @@
+{
+  "direction": "R13",
+  "date": "2026-12-26",
+  "question": "直接预测十分钟上涨和反弹持续性，能否稳定保本？",
+  "status": "首轮计划已归档",
+  "result": "锁定四方向八版本，逐月滚动拟合。",
+  "conclusion": "尚未计算新模型表现。",
+  "next": "核对候选及结算，比较方向、买方恢复、反弹持续及动态入场。",
+  "evidence": "experiments/R13/run01/plan.md"
+}
