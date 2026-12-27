@@ -1,0 +1,4 @@
+period,same_trades,wins,lost,pnl
+warm,True,31,0,-12
+validation,True,81,8,-36
+test,True,72,7,-110
