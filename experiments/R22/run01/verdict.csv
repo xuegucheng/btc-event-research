@@ -1,0 +1,7 @@
+group,rule,size,above,bound,without_best,scenarios,matched
+all,high,True,False,False,False,False,False
+all,hold,True,False,False,False,False,False
+joint,high,False,False,False,False,False,False
+joint,hold,False,False,False,False,False,False
+Y,high,False,True,False,True,True,False
+Y,hold,False,False,False,False,False,False

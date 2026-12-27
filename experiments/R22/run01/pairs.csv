@@ -1,0 +1,7 @@
+period,mode,targets,pairs,target_n,target_win,control_n,control_win,better,worse,p
+warm,strict,15,2,2,1,2,0,1,0,0.5033496650334967
+warm,nearest,15,11,11,8,11,5,4,1,0.1855814418558144
+validation,strict,16,7,7,5,7,2,3,0,0.12348765123487651
+validation,nearest,16,14,14,9,13,4,6,2,0.1357864213578642
+test,strict,16,2,2,2,2,2,0,0,1.0
+test,nearest,16,10,10,8,10,9,1,2,0.8726127387261274
