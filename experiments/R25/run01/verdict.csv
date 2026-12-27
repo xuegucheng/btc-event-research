@@ -1,0 +1,7 @@
+rule,retained,selective,size,above,bound,without_best,scenarios,matched,passed
+risk_70,False,False,False,False,False,False,False,False,False
+risk_80,False,False,True,False,False,False,False,False,False
+risk_90,True,True,True,False,False,False,False,False,False
+gap_70,False,False,False,False,False,False,False,False,False
+gap_80,False,False,False,False,False,False,False,False,False
+gap_90,False,True,True,False,False,False,False,False,False
