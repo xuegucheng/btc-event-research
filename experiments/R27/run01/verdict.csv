@@ -1,0 +1,5 @@
+rule,above,size,growth,without_best,bound,scenarios,all,timing,passed
+dual,False,False,False,False,False,False,False,False,False
+lead,False,False,False,False,False,False,False,False,False
+repair,False,False,False,False,False,False,False,False,False
+dual_repair,False,False,False,False,False,False,False,False,False
