@@ -1,52 +1,34 @@
-# BTC 事件合约研究（已结项）
+# BTC 10 分钟事件合约研究
 
-2026-12-27 结项。R01–R28 共留下 61 份研究档案。按各轮验证标准，没有找到能稳定盈利的 BTCUSDT 10 分钟事件合约策略。停止用同一批历史分钟数据继续优化方向信号，不建议据此投入本金。
+**公开历史模拟 · 2026-12-27 结项 · 28 个研究方向 · 31 份主线报告**
 
-- [结项报告](docs/结项报告.md) 汇总实证结果、补算方法和停研理由。
-- [研究方向指引](docs/研究方向.md) 列出 28 个方向及历次归档。
-- [实验规范](docs/实验规范.md) 说明时间切分、结算和对照检验。
+用公开行情预测 BTCUSDT 十分钟后的涨跌，能否长期赚到钱？我们测试了成交压力、均值回归、现货与永续价差以及不同入场时机。**没有找到能在不同年份和执行条件下稳定盈利的策略。**
 
-## 核心发现
+模拟中每投入 10 单位，猜对赚 8，猜错亏 10，平局退本。剔除平局，胜率要达到 **55.56%** 才能保本。以下结果均未经实盘验证，不建议据此交易。
 
-以下均为公开历史行情模拟，未经实盘验证。2026 年复验数据截至 11 月，各轮实际窗口见报告。
+[结项报告](docs/结项报告.md) · [按问题查找实验](experiments/README.md) · [复现指南](docs/复现指南.md) · [研究档案](docs/研究方向.md) · [R03 独立复验](https://github.com/xuegucheng/btc-event-research/blob/4e370e9ef6e822892a4e555fcd4d8dd109e6cdcd/experiments/R03/dot-audit-2026-12-24/report.md)
 
-1. **赔率门槛**。固定净赔付 80%、平局退本时，非平局保本胜率约 55.56%。若胜率只有 50%，每投入 100 单位平均亏 10 单位。R01–R07 的代表性结果见结项报告。
-2. **周末优势未能复制**。[R09](experiments/R09/run01/report.md) 周末亚盘诊断胜率为 60.39%，匹配后的工作日为 50.97%。另按账户规则模拟，工作日九种筛选胜率为 48.68%–52.10%，全部亏损。
-3. **微小价差足以改变盈亏**。[R23](experiments/R23/run01/report.md) 延迟入场的 263 笔交易中，假设结算价下调 2 bp，15 笔由赢转亏，净额从 +124 降到 −146 单位。
-4. **扩样没有带来独立验证**。[R28](experiments/R28/run01/report.md) 第一组 126 笔包含了 R27 事后组合的全部 100 笔。另一组移除模型门槛后，纯新增 362 笔仅赢 47.24%。R10–R28 反复使用相同年份的结果设计下一轮，后续表现不能当作独立样本外证据。
+## 三个值得复核的结果
 
-## 环境与复现校验
+| 问题 | 观察到的结果 | 原始报告 |
+|---|---|---|
+| 周末胜率高，能搬到工作日吗？ | 2026 年 1–11 月周末亚盘胜率为 60.39%，匹配后的工作日为 50.97%。另按账户规则测试的 9 种工作日筛选全部亏损。 | [R09 周末与工作日](experiments/R09/run01/report.md) |
+| 价格只差一点，结果会变多少？ | 同样 263 笔买涨交易，假设结算价下调 0.02%，15 笔由赢转亏，模拟净额从 +124 降至 −146 单位。 | [R23 结算偏差](experiments/R23/run01/report.md) |
+| 样本扩大后，高胜率还在吗？ | 126 笔中有 100 笔已在上一轮出现。另一次扩样单独统计 362 笔新交易，只赢了 171 笔（47.24%）。 | [R27 等待时机](experiments/R27/run01/report.md) · [R28 扩样](experiments/R28/run01/report.md) |
 
-使用 Python 3.11+（CI 使用 Python 3.12）。基础结算与归档校验仅依赖标准库；部分实验脚本依赖 `numpy`、`pandas`、`matplotlib`、`pyarrow`、`requests`。
+**为什么停在 R28？** 后期研究反复依据同一批年份的表现调整规则。即使每轮都单独划分时间段，这些数据也无法再独立检验新假设。[结项报告](docs/结项报告.md) 还解释了分钟行情为什么无法验证秒级锁价优势，以及方向猜对后换做永续合约为什么仍可能亏钱。
 
-在仓库根目录运行以下命令验证代码与归档一致性：
+## 怎么读这个仓库
 
-```bash
-python -m unittest discover -s tests
-python study.py examples/demo.csv --delay 1 --horizon 600 --payout 0.8
-python registry.py check
-```
+- **先看结论**　[结项报告](docs/结项报告.md) 汇总关键数字、计算口径和研究局限。
+- **追溯证据**　[实验目录](experiments/README.md) 可直接打开每轮方案和报告。[研究方向指引](docs/研究方向.md) 保留了 61 份 [JSON 档案](archives/) 的先后顺序和当时的决策。
+- **自己核算**　[复现指南](docs/复现指南.md) 从一个无需下载行情的示例开始，再用 R23 账本复核盈亏。[实验规范](docs/实验规范.md) 说明信号时点、对照组和验证标准。
 
-说明：
-- `examples/demo.csv` 为虚构示例数据，仅用于验证 `study.py` 结算流程。
-- `study.py` 只接收已生成的方向信号与指数价格，不连接交易所账户、不执行下单。
-- 原始行情大文件保存在本地 `data/`（已加入 `.gitignore`），复现时请查阅各轮报告及其引用的上游数据清单与 SHA-256 校验记录。
+## 两个分支分别保存什么
 
-## 仓库结构
+| 分支 | 内容 |
+|---|---|
+| [main](https://github.com/xuegucheng/btc-event-research/tree/main) | 默认阅读入口，包含 R01–R28 的完整主线、结项报告和复现工具。 |
+| [dot/r03-audit-2026-12-24](https://github.com/xuegucheng/btc-event-research/tree/dot/r03-audit-2026-12-24) | 从早期快照独立重算 R03。复验支持停止单独优化该规则的结论。可直接读[复验报告](https://github.com/xuegucheng/btc-event-research/blob/4e370e9ef6e822892a4e555fcd4d8dd109e6cdcd/experiments/R03/dot-audit-2026-12-24/report.md)和[重算步骤](https://github.com/xuegucheng/btc-event-research/blob/4e370e9ef6e822892a4e555fcd4d8dd109e6cdcd/experiments/R03/dot-audit-2026-12-24/reproduce.md)。 |
 
-- `docs/`：[结项报告](docs/结项报告.md)、[研究方向指引](docs/研究方向.md)、[方向源](docs/方向源.md)、[实验规范](docs/实验规范.md)。
-- `archives/`：按时间顺序追加的 61 份 JSON 研究档案（只增不改，保留全部失败与样本不足记录）。
-- `experiments/R01`–`R28/`：各轮事前预登记 `plan.md`、分析脚本、统计表、图表与 `report.md`。
-- `tests/`：58 项单元测试，核对结算逻辑、归档一致性与各轮实验账本。
-- `registry.py` / `study.py` / `features.py`：研究归档、模拟结算与秒级成交特征提取工具。
-
-## 归档与维护说明
-
-项目已停研。以下保留原有预登记与索引生成流程，供复用。
-
-1. 在 `experiments/` 下保存方案、代码、数据清单与报告；原始大文件留在本地 `data/`。
-2. 复制 `examples/archive.json` 到根目录 `draft.json` 并填写真实结果。
-3. 运行 `python registry.py archive draft.json`，再运行 `python registry.py check` 与 `python -m unittest discover -s tests`。
-4. 修改方向定义请编辑 `docs/方向源.md` 后运行 `python registry.py build`。
-
-> **免责声明**：本仓库所有内容均为公开历史数据的量化研究记录，不构成投资建议，不鼓励任何实盘交易。
+独立复验使用原来的历史日期，不能算新增样本。复验分支保留当时的仓库快照，后续研究请看 `main`。

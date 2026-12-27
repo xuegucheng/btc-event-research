@@ -1,5 +1,9 @@
 # Dot 任务单 · R03 独立复验与远程归档
 
+[项目首页](../README.md) · [文档目录](README.md) · [实验目录](../experiments/README.md)
+
+> **历史任务单，已完成。** 下文保留任务下达时的仓库状态。查看独立分支的[复验结论](https://github.com/xuegucheng/btc-event-research/blob/4e370e9ef6e822892a4e555fcd4d8dd109e6cdcd/experiments/R03/dot-audit-2026-12-24/report.md)和[复验步骤](https://github.com/xuegucheng/btc-event-research/blob/4e370e9ef6e822892a4e555fcd4d8dd109e6cdcd/experiments/R03/dot-audit-2026-12-24/reproduce.md)。
+
 请在 GitHub 私有仓库 [xuegucheng/btc-event-research](https://github.com/xuegucheng/btc-event-research) 完成 R03 两轮研究的端到端独立复验。请实际执行数据校验、计算、核对、归档和推送。目标是判断原结果能否重现、原方法是否可靠，以及量与笔数背离是否值得保留。复现同一批数据不能算新增样本验证。R04 留给后续研究。
 
 ## 1. 先保存验证计划
