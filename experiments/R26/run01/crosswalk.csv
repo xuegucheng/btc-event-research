@@ -1,0 +1,12 @@
+period,rule,t,added,win
+validation,extra,2025-12-15 16:40:00,True,1
+validation,gap0,2025-05-15 13:50:00,True,1
+validation,gap0,2025-05-20 02:55:00,True,0
+validation,gap1,2025-12-15 16:40:00,True,1
+validation,lowrisk,2025-12-15 16:40:00,True,1
+validation,softer,2025-12-15 16:40:00,True,1
+test,extra,2026-02-18 19:35:00,True,1
+test,gap2,2026-02-18 19:35:00,True,1
+test,lowrisk,2026-02-18 19:35:00,True,1
+test,softer,2026-02-18 19:35:00,True,1
+test,tighter,2026-02-18 19:35:00,True,1

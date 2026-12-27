@@ -1,0 +1,5 @@
+rule,standalone,growth,preserve,size,lower,without_best,scenarios,matched,passed
+buy,False,False,False,False,False,False,False,False,False
+turn_buy,False,False,False,False,False,False,False,False,False
+ease,False,False,False,False,False,True,False,False,False
+widen,False,False,False,False,False,False,False,False,False
