@@ -1,0 +1,5 @@
+rule,above,expanded,scenarios,size,growth,without_best,bound,matched,timing,passed
+dip5,False,False,False,True,False,False,False,False,False,False
+hold,False,False,False,True,False,False,False,False,False,False
+hold5,False,False,False,False,False,False,False,False,False,False
+no_dual,False,False,False,True,False,False,False,False,True,False
