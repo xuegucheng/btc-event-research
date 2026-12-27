@@ -1,0 +1,10 @@
+period,rule,t,added,win
+validation,local_c2,2025-05-20 02:55:00,True,0
+validation,local_four,2025-05-20 02:55:00,True,0
+validation,local_mean,2025-12-15 16:40:00,True,1
+test,absolute,2026-06-03 20:55:00,True,1
+test,local_c2,2026-09-21 01:55:00,True,1
+test,local_four,2026-09-21 01:55:00,True,1
+test,local_safe,2026-09-21 01:55:00,True,1
+test,local_mean,2026-02-18 19:35:00,True,1
+test,local_up,2026-02-18 19:35:00,True,1

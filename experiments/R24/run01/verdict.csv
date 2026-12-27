@@ -1,0 +1,7 @@
+group,rule,size,above,bound,without_best,scenarios,matched,passed,protect
+all,c2,True,False,False,False,False,False,False,
+all,four,True,False,False,False,False,False,False,
+impact,c2,True,False,False,False,False,False,False,
+impact,four,True,False,False,False,False,False,False,
+original,c2,True,False,False,False,False,False,False,False
+original,four,True,False,False,False,False,False,False,False
